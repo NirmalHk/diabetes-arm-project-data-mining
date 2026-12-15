@@ -132,11 +132,6 @@ python 03_compare_miners.py      # FP-Growth vs Apriori timing
 
 Exact itemset and rule counts can differ by a handful between pandas/mlxtend versions.
 
-## AI use
-
-I used Claude for help planning the analysis, writing and debugging the code, and drafting the
-report. This was allowed for the project and is disclosed in the report itself.
-
 ## References
 
 - Strack et al. (2014). Impact of HbA1c Measurement on Hospital Readmission Rates. *BioMed Research International.*
