@@ -1,0 +1,45 @@
+FP-Growth: 25,689 frequent itemsets
+rules kept (demographic/insurance -> care/outcome): 13,804
+
+Case-study rules:
+  {race=Caucasian, payer_code=MC} -> A1Cresult=NotOrdered  support=0.194 conf=0.848 lift=1.04
+  {race=AfricanAmerican, payer_code=MC} -> A1Cresult=NotOrdered  support=0.032 conf=0.843 lift=1.03
+
+H1  P(A1C not ordered) overall = 0.816
+race
+AfricanAmerican    0.795
+Caucasian          0.825
+Hispanic           0.737
+Other              0.781
+    overall gap (max-min) = 0.088
+
+    payer strata (n >= 1000):
+  payer     n      gap  verdict
+Unknown 30414 0.094651 persists
+     MC 19782 0.084371 persists
+     HM  3984 0.014333  shrinks
+     BC  3397 0.008383  shrinks
+     SP  3303 0.126347 persists
+     MD  2165 0.048021 persists
+     CP  1937 0.077597 persists
+     UN  1855 0.054256 persists
+  Other  1838 0.105240 persists
+     CM  1295 0.059928 persists
+    strata that shrink: 2 of 10
+
+H2  treatment intensity by race (share in 'high' bin):
+    num_medications_bin        min=0.202 (Hispanic)  max=0.304 (Caucasian)  gap=0.102
+    num_lab_procedures_bin     min=0.306 (AfricanAmerican)  max=0.349 (Hispanic)  gap=0.043
+    time_in_hospital_bin       min=0.226 (Hispanic)  max=0.275 (AfricanAmerican)  gap=0.049
+
+H3  P(readmit<30 | A1C not ordered) = 0.091
+    P(readmit<30 | A1C ordered)     = 0.084
+    readmit<30 by race within 'not ordered':
+race
+AfricanAmerican    0.088
+Caucasian          0.093
+Hispanic           0.080
+Other              0.073
+Unknown            0.078
+
+Unknown-payer readmit<30 = 0.099  vs overall 0.090
